@@ -1,4 +1,4 @@
-# Handoff Laboratory
+# Agent Handoff Laboratory
 
 **A research design for discovering what agents actually need to say to each other.**
 
